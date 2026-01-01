@@ -3,4 +3,5 @@ Mounish = "29/1/2013"
 Advay = "2/1/2013"
 Harshitha = "3/1/2015"
 Victor = "22/2/2022"
-print("The Birthday's")
+
+print("everyone's birthdays are",Hariharan,Mounish,Advay,Harshitha,Victor)
